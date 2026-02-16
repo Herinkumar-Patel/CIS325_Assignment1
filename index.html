@@ -1,17 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>My First Web Page</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CIS 325 - Assignment</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <header>
+    <h1>Welcome</h1>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="dynamic.html">Dynamic</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <h1>Welcome to My Web Page</h1>
-    <p>This is a simple static webpage.</p>
+  <main>
+    <section>
+      <h2>Project Pages</h2>
+      <p>Buttons:</p>
 
-    <button onclick="showMessage()">Click Me</button>
+      <div class="button-list" role="group" aria-label="Page buttons">
+        <button type="button">Home</button>
+        <button type="button">About</button>
+        <button type="button">Contact</button>
+        <button type="button">Register</button>
+        <button type="button">Dynamic</button>
+      </div>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
+  <footer>
+    <p>&copy; 2026 CIS 325</p>
+  </footer>
 </body>
 </html>
